@@ -15,7 +15,7 @@ end
 ```
 First, a list of file names are obtained from the items folder. These are then each inputted into the [`SMODS.load_file()`](/Steamodded/smods/wiki/Utility#mod-facing-utilities) function, which takes a file name and returns the code within as a function that can be run. Finally, this function is ran.
 
-# Loading the global file
+## Loading the global file
 
 [`global.lua`](../blob/main/global.lua) contains constants and functions used across all files. This file is loaded first before loading any other file with the following simple code:
 
@@ -27,5 +27,5 @@ f()
 
 `G_TWMG`, the object that `global.lua` adds values to, has a high scope, and thus the previous code can add to it without needing to define `G_TWMG` directly in `global.lua`.
 
-# Acknowledgements
+## Acknowledgements
 The file-loading code is based on the file-loading code found in [`Cryptid.lua`](/MathIsFun0/Cryptid/blob/main/Cryptid.lua#L30) for the Cryptid mod.
