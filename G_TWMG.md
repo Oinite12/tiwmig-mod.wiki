@@ -7,6 +7,12 @@ Functions added here often handle repetitive tasks where having a consistent fun
 * `G_TWMG.commenting_out_targets` - TABLE: Used exclusively by Commenting Out (Joker, `j_tiwmig_commenting_out`) to keep track of which Jokers each instance of Commenting Out is debuffing. Keys are STRING of the form `'tiwmig_commenting_out_' .. tostring(card.ID)`, values are Card objects corresponding to held Jokers.
 
 # `G_TWMG` functions
+## `G_TWMG.layer_name`
+* **Arguments:** `type` STRING, `id` STRING or NUMBER
+* **Output:** STRING
+
+A shorthand for `tiwmig_<type>_sprite_<id>`; used to more easily standardize the key name of [card layers](../wiki/Multi-layer-cards).
+
 ## `G_TWMG.get_j_name`
 * **Arguments:** `joker_key` STRING
 * **Output:** STRING
