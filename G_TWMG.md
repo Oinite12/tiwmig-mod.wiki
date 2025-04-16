@@ -4,7 +4,7 @@ Functions added here often handle repetitive tasks where having a consistent fun
 
 # `G_TWMG` values
 * `.max_card_layers` - NUMBER: The maximum number of additional card layers that will be rendered.
-* `.inf_j_iter` - TABLE: Used in the infinite Joker iterator.
+* `.inf_j_iter` - TABLE: Used in the [infinite Joker iterator](../Infinite-iterator).
   * `.index` - NUMBER: The index of the group of Jokers to iterate; updated repeatedly by the infinite Joker iterator.
   * `.group_size` - NUMBER: The size of groups of Jokers to iterate.
   * `.funcs` - TABLE: Contains functions that take `i` NUMBER, which is the index of *each individual* Joker. These functions are run by the infinite Joker iterator.
